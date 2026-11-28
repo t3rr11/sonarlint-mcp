@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const PROJECT_ROOT = path.resolve(here, "..");
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.2";
 
 function parsePositiveInt(value: string | undefined, fallback: number): number {
   const n = Number(value);
